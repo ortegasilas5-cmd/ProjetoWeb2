@@ -1,0 +1,15 @@
+﻿using ProjetoWeb1.Models;
+
+namespace ProjetoWeb1.Interfaces
+{
+    public interface IUsuarioRepositorio
+    {
+        /*
+         Interface funciona como um contrato define
+        o que uma classe deve fazer e quais metodos e propriedades tera,
+        mas nao diz como deve fazer
+        */
+
+        LoginViewModel Validar(string email, string senha);
+    }
+}
